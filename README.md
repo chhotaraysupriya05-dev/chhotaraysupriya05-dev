@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**chhotaraysupriya05-dev/chhotaraysupriya05-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Supriya Chhotaray! 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development and Emerging Technologies.
+
+🌱 Currently learning and improving my skills in Java, Python, SQL and Web Development.
+
+🛠️ **Technical Skills**
+- Programming: Java, Python, C
+- Database: MySQL, SQL
+- Web Development: HTML, CSS, JavaScript, Angular
+- Backend: Spring Boot
+
+🚀 **Projects**
+- Nagarsetu – Academic team project
+- Property360 – Property management platform
+
+🎯 **Career Goal**
+Seeking opportunities to learn, collaborate and contribute to real-world software development projects.
+
+📫 **Connect with me**
+- Email: chhotaraysupriya05@gmail.com
+- GitHub: https://github.com/chhotaraysupriya05-dev
